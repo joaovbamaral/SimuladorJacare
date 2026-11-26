@@ -1,0 +1,28 @@
+Créditos dos modelos e texturas baixados (todos gratuitos)
+
+Poly Haven (https://polyhaven.com) - licença CC0 (domínio público):
+  Árvores: island_tree_01, island_tree_02, island_tree_03, tree_small_02, dead_tree_trunk_02
+  Plantas: fern_02, calathea_orbifolia_01, pachira_aquatica_01, shrub_03, shrub_04
+  Pedras e troncos: boulder_01, rock_07, rock_09, stone_01, rock_moss_set_01, rock_moss_set_02, root_cluster_01, tree_stump_01
+  Texturas do chão: leafy_grass, brown_mud_leaves_01, mud_forest, mossy_rock
+  Céu (HDRI): kloofendal_48d_partly_cloudy_puresky
+
+OpenGameArt (https://opengameart.org) - licença CC0:
+  Jacaré: "Crocodile" por br-n518 (https://opengameart.org/content/crocodile)
+     (textura de cor refeita para parecer jacaré)
+  Veado: "Deer Female" (https://opengameart.org/content/deer-female)
+
+Os modelos da Poly Haven foram simplificados (menos polígonos + LOD) para rodar bem no jogo.
+CC0 não exige crédito, mas é legal agradecer aos autores.
+
+Peixes (CC0):
+  Lúcio: "Esox - animated fish" por cdmir / Čestmír Dammer (https://opengameart.org/content/esox-animated-fish)
+  Rutilo: "Fish animated" por cdmir / Čestmír Dammer (https://opengameart.org/content/fish-animated)
+
+Casas da vila: modeladas para este projeto, com texturas CC0 da Poly Haven (polyhaven.com):
+  red_plaster_weathered, blue_plaster_weathered, painted_worn_brick, clay_roof_tiles_02, clay_roof_tiles_03,
+  corrugated_iron, rusty_corrugated_iron, green_rough_planks, blue_painted_planks, wood_floor_deck,
+  rough_pine_door, wood_shutter, weathered_planks, concrete_wall_006, painted_plaster_wall
+Objetos da vila (CC0, Poly Haven): modular_wooden_pier, Barrel_01, barrel_03, stone_fire_pit, wooden_crate_01
+Capim 3D: gerado pelo próprio projeto (shader Jacare/Grama).
+Jacaré (versão 2): mesmo modelo de br-n518, suavizado, com couro, olhos e animação de nadar refeitos para o projeto.

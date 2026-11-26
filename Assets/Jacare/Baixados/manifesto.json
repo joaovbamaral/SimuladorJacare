@@ -1,0 +1,1335 @@
+{
+ "itens": [
+  {
+   "arquivo": "Arvores/dead_tree_trunk_02.fbx",
+   "categoria": "tronco",
+   "medida": "largura",
+   "min": 4,
+   "max": 6.5,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "dead_tree_trunk_02",
+     "cor": "Arvores/Texturas/dead_tree_trunk_02_cor.jpg",
+     "normal": "Arvores/Texturas/dead_tree_trunk_02_normal.jpg",
+     "mask": "Arvores/Texturas/dead_tree_trunk_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Arvores/island_tree_01.fbx",
+   "categoria": "arvore",
+   "medida": "altura",
+   "min": 7,
+   "max": 11,
+   "colisor": "capsula",
+   "materiais": [
+    {
+     "nome": "island_tree_01",
+     "cor": "Arvores/Texturas/island_tree_01_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_01_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_01_leaves",
+     "cor": "Arvores/Texturas/island_tree_01_leaves_cor.png",
+     "normal": "Arvores/Texturas/island_tree_01_leaves_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_01_leaves_mask.png",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_01_branches",
+     "cor": "Arvores/Texturas/island_tree_01_branches_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_01_branches_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_01_branches_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Arvores/island_tree_02.fbx",
+   "categoria": "arvore",
+   "medida": "altura",
+   "min": 7,
+   "max": 11,
+   "colisor": "capsula",
+   "materiais": [
+    {
+     "nome": "island_tree_02",
+     "cor": "Arvores/Texturas/island_tree_02_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_02_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_02_leaves",
+     "cor": "Arvores/Texturas/island_tree_02_leaves_cor.png",
+     "normal": "Arvores/Texturas/island_tree_02_leaves_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_02_leaves_mask.png",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_02_branches",
+     "cor": "Arvores/Texturas/island_tree_02_branches_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_02_branches_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_02_branches_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Arvores/island_tree_03.fbx",
+   "categoria": "arvore",
+   "medida": "altura",
+   "min": 7,
+   "max": 11,
+   "colisor": "capsula",
+   "materiais": [
+    {
+     "nome": "island_tree_03",
+     "cor": "Arvores/Texturas/island_tree_03_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_03_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_03_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_03_leaves",
+     "cor": "Arvores/Texturas/island_tree_03_leaves_cor.png",
+     "normal": "Arvores/Texturas/island_tree_03_leaves_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_03_leaves_mask.png",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "island_tree_03_branches",
+     "cor": "Arvores/Texturas/island_tree_03_branches_cor.jpg",
+     "normal": "Arvores/Texturas/island_tree_03_branches_normal.jpg",
+     "mask": "Arvores/Texturas/island_tree_03_branches_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Arvores/tree_small_02.fbx",
+   "categoria": "arvore",
+   "medida": "altura",
+   "min": 7,
+   "max": 12,
+   "colisor": "capsula",
+   "materiais": [
+    {
+     "nome": "tree_small_02_branches",
+     "cor": "Arvores/Texturas/tree_small_02_branches_cor.jpg",
+     "normal": "Arvores/Texturas/tree_small_02_branches_normal.jpg",
+     "mask": "Arvores/Texturas/tree_small_02_branches_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "tree_small_02_leaves",
+     "cor": "Arvores/Texturas/tree_small_02_leaves_cor.png",
+     "normal": "Arvores/Texturas/tree_small_02_leaves_normal.jpg",
+     "mask": "Arvores/Texturas/tree_small_02_leaves_mask.png",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "tree_small_02_trunk",
+     "cor": "Arvores/Texturas/tree_small_02_trunk_cor.jpg",
+     "normal": "Arvores/Texturas/tree_small_02_trunk_normal.jpg",
+     "mask": "Arvores/Texturas/tree_small_02_trunk_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/calathea_orbifolia_01_1.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "calathea_orbifolia_01",
+     "cor": "Plantas/Texturas/calathea_orbifolia_01_cor.jpg",
+     "normal": "Plantas/Texturas/calathea_orbifolia_01_normal.jpg",
+     "mask": "Plantas/Texturas/calathea_orbifolia_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/calathea_orbifolia_01_2.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "calathea_orbifolia_01",
+     "cor": "Plantas/Texturas/calathea_orbifolia_01_cor.jpg",
+     "normal": "Plantas/Texturas/calathea_orbifolia_01_normal.jpg",
+     "mask": "Plantas/Texturas/calathea_orbifolia_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/calathea_orbifolia_01_3.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "calathea_orbifolia_01",
+     "cor": "Plantas/Texturas/calathea_orbifolia_01_cor.jpg",
+     "normal": "Plantas/Texturas/calathea_orbifolia_01_normal.jpg",
+     "mask": "Plantas/Texturas/calathea_orbifolia_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/calathea_orbifolia_01_4.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "calathea_orbifolia_01",
+     "cor": "Plantas/Texturas/calathea_orbifolia_01_cor.jpg",
+     "normal": "Plantas/Texturas/calathea_orbifolia_01_normal.jpg",
+     "mask": "Plantas/Texturas/calathea_orbifolia_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/calathea_orbifolia_01_5.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "calathea_orbifolia_01",
+     "cor": "Plantas/Texturas/calathea_orbifolia_01_cor.jpg",
+     "normal": "Plantas/Texturas/calathea_orbifolia_01_normal.jpg",
+     "mask": "Plantas/Texturas/calathea_orbifolia_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/fern_02_1.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "fern_02",
+     "cor": "Plantas/Texturas/fern_02_cor.jpg",
+     "normal": "Plantas/Texturas/fern_02_normal.jpg",
+     "mask": "Plantas/Texturas/fern_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/fern_02_2.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "fern_02",
+     "cor": "Plantas/Texturas/fern_02_cor.jpg",
+     "normal": "Plantas/Texturas/fern_02_normal.jpg",
+     "mask": "Plantas/Texturas/fern_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/fern_02_3.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "fern_02",
+     "cor": "Plantas/Texturas/fern_02_cor.jpg",
+     "normal": "Plantas/Texturas/fern_02_normal.jpg",
+     "mask": "Plantas/Texturas/fern_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/fern_02_4.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.6,
+   "max": 1.1,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "fern_02",
+     "cor": "Plantas/Texturas/fern_02_cor.jpg",
+     "normal": "Plantas/Texturas/fern_02_normal.jpg",
+     "mask": "Plantas/Texturas/fern_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/pachira_aquatica_01_1.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 1.4,
+   "max": 2.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "pachira_aquatica_01_bark",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_bark_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_bark_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_bark_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "pachira_aquatica_01_leaves",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_leaves_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_leaves_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_leaves_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/pachira_aquatica_01_2.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 1.4,
+   "max": 2.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "pachira_aquatica_01_bark",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_bark_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_bark_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_bark_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "pachira_aquatica_01_leaves",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_leaves_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_leaves_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_leaves_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/pachira_aquatica_01_3.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 1.4,
+   "max": 2.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "pachira_aquatica_01_bark",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_bark_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_bark_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_bark_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "pachira_aquatica_01_leaves",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_leaves_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_leaves_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_leaves_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/pachira_aquatica_01_4.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 1.4,
+   "max": 2.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "pachira_aquatica_01_bark",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_bark_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_bark_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_bark_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    },
+    {
+     "nome": "pachira_aquatica_01_leaves",
+     "cor": "Plantas/Texturas/pachira_aquatica_01_leaves_cor.jpg",
+     "normal": "Plantas/Texturas/pachira_aquatica_01_leaves_normal.jpg",
+     "mask": "Plantas/Texturas/pachira_aquatica_01_leaves_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_03_1.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.7,
+   "max": 1.2,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_03",
+     "cor": "Plantas/Texturas/shrub_03_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_03_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_03_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_03_2.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.7,
+   "max": 1.2,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_03",
+     "cor": "Plantas/Texturas/shrub_03_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_03_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_03_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_03_3.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.7,
+   "max": 1.2,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_03",
+     "cor": "Plantas/Texturas/shrub_03_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_03_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_03_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_03_4.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.7,
+   "max": 1.2,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_03",
+     "cor": "Plantas/Texturas/shrub_03_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_03_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_03_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_04_1.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.9,
+   "max": 1.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_04",
+     "cor": "Plantas/Texturas/shrub_04_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_04_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_04_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_04_2.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.9,
+   "max": 1.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_04",
+     "cor": "Plantas/Texturas/shrub_04_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_04_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_04_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Plantas/shrub_04_3.fbx",
+   "categoria": "planta",
+   "medida": "altura",
+   "min": 0.9,
+   "max": 1.6,
+   "colisor": "nenhum",
+   "materiais": [
+    {
+     "nome": "shrub_04",
+     "cor": "Plantas/Texturas/shrub_04_cor.jpg",
+     "normal": "Plantas/Texturas/shrub_04_normal.jpg",
+     "mask": "Plantas/Texturas/shrub_04_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/boulder_01.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 1.5,
+   "max": 3,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "boulder_01",
+     "cor": "Pedras/Texturas/boulder_01_cor.jpg",
+     "normal": "Pedras/Texturas/boulder_01_normal.jpg",
+     "mask": "Pedras/Texturas/boulder_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/rock_07.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 0.8,
+   "max": 1.8,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "rock_07",
+     "cor": "Pedras/Texturas/rock_07_cor.jpg",
+     "normal": "Pedras/Texturas/rock_07_normal.jpg",
+     "mask": "Pedras/Texturas/rock_07_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/rock_09.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 0.8,
+   "max": 1.6,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "rock_09",
+     "cor": "Pedras/Texturas/rock_09_cor.jpg",
+     "normal": "Pedras/Texturas/rock_09_normal.jpg",
+     "mask": "Pedras/Texturas/rock_09_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/rock_moss_set_01.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 3,
+   "max": 5,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "rock_moss_set_01",
+     "cor": "Pedras/Texturas/rock_moss_set_01_cor.jpg",
+     "normal": "Pedras/Texturas/rock_moss_set_01_normal.jpg",
+     "mask": "Pedras/Texturas/rock_moss_set_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/rock_moss_set_02.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 3,
+   "max": 5,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "rock_moss_set_02",
+     "cor": "Pedras/Texturas/rock_moss_set_02_cor.jpg",
+     "normal": "Pedras/Texturas/rock_moss_set_02_normal.jpg",
+     "mask": "Pedras/Texturas/rock_moss_set_02_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/root_cluster_01.fbx",
+   "categoria": "tronco",
+   "medida": "largura",
+   "min": 2.5,
+   "max": 4,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "root_cluster_01",
+     "cor": "Pedras/Texturas/root_cluster_01_cor.jpg",
+     "normal": "Pedras/Texturas/root_cluster_01_normal.jpg",
+     "mask": "Pedras/Texturas/root_cluster_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/stone_01.fbx",
+   "categoria": "pedra",
+   "medida": "largura",
+   "min": 0.4,
+   "max": 0.9,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "stone_01",
+     "cor": "Pedras/Texturas/stone_01_cor.jpg",
+     "normal": "Pedras/Texturas/stone_01_normal.jpg",
+     "mask": "Pedras/Texturas/stone_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Pedras/tree_stump_01.fbx",
+   "categoria": "tronco",
+   "medida": "largura",
+   "min": 1.0,
+   "max": 1.7,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "tree_stump_01",
+     "cor": "Pedras/Texturas/tree_stump_01_cor.jpg",
+     "normal": "Pedras/Texturas/tree_stump_01_normal.jpg",
+     "mask": "Pedras/Texturas/tree_stump_01_mask.png",
+     "recorte": false,
+     "duasFaces": true
+    }
+   ]
+  },
+  {
+   "arquivo": "Casas/casa_vermelha.fbx",
+   "categoria": "casa",
+   "medida": "largura",
+   "min": 9.23,
+   "max": 9.23,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "casa_cimento",
+     "cor": "Casas/Texturas/concrete_wall_006_cor.jpg",
+     "normal": "Casas/Texturas/concrete_wall_006_normal.jpg",
+     "mask": "Casas/Texturas/concrete_wall_006_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_reboco_vermelho",
+     "cor": "Casas/Texturas/red_plaster_weathered_cor.jpg",
+     "normal": "Casas/Texturas/red_plaster_weathered_normal.jpg",
+     "mask": "Casas/Texturas/red_plaster_weathered_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_porta",
+     "cor": "Casas/Texturas/rough_pine_door_cor.jpg",
+     "normal": "Casas/Texturas/rough_pine_door_normal.jpg",
+     "mask": "Casas/Texturas/rough_pine_door_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_acabamento",
+     "cor": "Casas/Texturas/painted_plaster_wall_cor.jpg",
+     "normal": "Casas/Texturas/painted_plaster_wall_normal.jpg",
+     "mask": "Casas/Texturas/painted_plaster_wall_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_vidro",
+     "cor": "Casas/Texturas/casa_vidro_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_vidro_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_janela_madeira",
+     "cor": "Casas/Texturas/wood_shutter_cor.jpg",
+     "normal": "Casas/Texturas/wood_shutter_normal.jpg",
+     "mask": "Casas/Texturas/wood_shutter_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_telha_barro",
+     "cor": "Casas/Texturas/clay_roof_tiles_03_cor.jpg",
+     "normal": "Casas/Texturas/clay_roof_tiles_03_normal.jpg",
+     "mask": "Casas/Texturas/clay_roof_tiles_03_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_madeira",
+     "cor": "Casas/Texturas/weathered_planks_cor.jpg",
+     "normal": "Casas/Texturas/weathered_planks_normal.jpg",
+     "mask": "Casas/Texturas/weathered_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_caixa_dagua",
+     "cor": "Casas/Texturas/casa_caixa_dagua_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_caixa_dagua_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Casas/casa_azul.fbx",
+   "categoria": "casa",
+   "medida": "largura",
+   "min": 8.22,
+   "max": 8.22,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "casa_cimento",
+     "cor": "Casas/Texturas/concrete_wall_006_cor.jpg",
+     "normal": "Casas/Texturas/concrete_wall_006_normal.jpg",
+     "mask": "Casas/Texturas/concrete_wall_006_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_reboco_azul",
+     "cor": "Casas/Texturas/blue_plaster_weathered_cor.jpg",
+     "normal": "Casas/Texturas/blue_plaster_weathered_normal.jpg",
+     "mask": "Casas/Texturas/blue_plaster_weathered_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_porta",
+     "cor": "Casas/Texturas/rough_pine_door_cor.jpg",
+     "normal": "Casas/Texturas/rough_pine_door_normal.jpg",
+     "mask": "Casas/Texturas/rough_pine_door_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_acabamento",
+     "cor": "Casas/Texturas/painted_plaster_wall_cor.jpg",
+     "normal": "Casas/Texturas/painted_plaster_wall_normal.jpg",
+     "mask": "Casas/Texturas/painted_plaster_wall_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_vidro",
+     "cor": "Casas/Texturas/casa_vidro_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_vidro_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_janela_madeira",
+     "cor": "Casas/Texturas/wood_shutter_cor.jpg",
+     "normal": "Casas/Texturas/wood_shutter_normal.jpg",
+     "mask": "Casas/Texturas/wood_shutter_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_telha_barro_velha",
+     "cor": "Casas/Texturas/clay_roof_tiles_02_cor.jpg",
+     "normal": "Casas/Texturas/clay_roof_tiles_02_normal.jpg",
+     "mask": "Casas/Texturas/clay_roof_tiles_02_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_madeira",
+     "cor": "Casas/Texturas/weathered_planks_cor.jpg",
+     "normal": "Casas/Texturas/weathered_planks_normal.jpg",
+     "mask": "Casas/Texturas/weathered_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_caixa_dagua",
+     "cor": "Casas/Texturas/casa_caixa_dagua_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_caixa_dagua_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Casas/casa_tijolo.fbx",
+   "categoria": "casa",
+   "medida": "largura",
+   "min": 8.6,
+   "max": 8.6,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "casa_cimento",
+     "cor": "Casas/Texturas/concrete_wall_006_cor.jpg",
+     "normal": "Casas/Texturas/concrete_wall_006_normal.jpg",
+     "mask": "Casas/Texturas/concrete_wall_006_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_tijolo_pintado",
+     "cor": "Casas/Texturas/painted_worn_brick_cor.jpg",
+     "normal": "Casas/Texturas/painted_worn_brick_normal.jpg",
+     "mask": "Casas/Texturas/painted_worn_brick_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_porta",
+     "cor": "Casas/Texturas/rough_pine_door_cor.jpg",
+     "normal": "Casas/Texturas/rough_pine_door_normal.jpg",
+     "mask": "Casas/Texturas/rough_pine_door_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_acabamento",
+     "cor": "Casas/Texturas/painted_plaster_wall_cor.jpg",
+     "normal": "Casas/Texturas/painted_plaster_wall_normal.jpg",
+     "mask": "Casas/Texturas/painted_plaster_wall_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_vidro",
+     "cor": "Casas/Texturas/casa_vidro_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_vidro_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_janela_madeira",
+     "cor": "Casas/Texturas/wood_shutter_cor.jpg",
+     "normal": "Casas/Texturas/wood_shutter_normal.jpg",
+     "mask": "Casas/Texturas/wood_shutter_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_telha_barro_velha",
+     "cor": "Casas/Texturas/clay_roof_tiles_02_cor.jpg",
+     "normal": "Casas/Texturas/clay_roof_tiles_02_normal.jpg",
+     "mask": "Casas/Texturas/clay_roof_tiles_02_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_madeira",
+     "cor": "Casas/Texturas/weathered_planks_cor.jpg",
+     "normal": "Casas/Texturas/weathered_planks_normal.jpg",
+     "mask": "Casas/Texturas/weathered_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Casas/casa_palafita_verde.fbx",
+   "categoria": "casa",
+   "medida": "largura",
+   "min": 6.9,
+   "max": 6.9,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "casa_madeira",
+     "cor": "Casas/Texturas/weathered_planks_cor.jpg",
+     "normal": "Casas/Texturas/weathered_planks_normal.jpg",
+     "mask": "Casas/Texturas/weathered_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_deck",
+     "cor": "Casas/Texturas/wood_floor_deck_cor.jpg",
+     "normal": "Casas/Texturas/wood_floor_deck_normal.jpg",
+     "mask": "Casas/Texturas/wood_floor_deck_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_tabua_verde",
+     "cor": "Casas/Texturas/green_rough_planks_cor.jpg",
+     "normal": "Casas/Texturas/green_rough_planks_normal.jpg",
+     "mask": "Casas/Texturas/green_rough_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_porta",
+     "cor": "Casas/Texturas/rough_pine_door_cor.jpg",
+     "normal": "Casas/Texturas/rough_pine_door_normal.jpg",
+     "mask": "Casas/Texturas/rough_pine_door_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_vidro",
+     "cor": "Casas/Texturas/casa_vidro_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_vidro_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_janela_madeira",
+     "cor": "Casas/Texturas/wood_shutter_cor.jpg",
+     "normal": "Casas/Texturas/wood_shutter_normal.jpg",
+     "mask": "Casas/Texturas/wood_shutter_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_zinco_ferrugem",
+     "cor": "Casas/Texturas/rusty_corrugated_iron_cor.jpg",
+     "normal": "Casas/Texturas/rusty_corrugated_iron_normal.jpg",
+     "mask": "Casas/Texturas/rusty_corrugated_iron_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Casas/casa_palafita_azul.fbx",
+   "categoria": "casa",
+   "medida": "largura",
+   "min": 5.9,
+   "max": 5.9,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "casa_madeira",
+     "cor": "Casas/Texturas/weathered_planks_cor.jpg",
+     "normal": "Casas/Texturas/weathered_planks_normal.jpg",
+     "mask": "Casas/Texturas/weathered_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_deck",
+     "cor": "Casas/Texturas/wood_floor_deck_cor.jpg",
+     "normal": "Casas/Texturas/wood_floor_deck_normal.jpg",
+     "mask": "Casas/Texturas/wood_floor_deck_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_tabua_azul",
+     "cor": "Casas/Texturas/blue_painted_planks_cor.jpg",
+     "normal": "Casas/Texturas/blue_painted_planks_normal.jpg",
+     "mask": "Casas/Texturas/blue_painted_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_porta",
+     "cor": "Casas/Texturas/rough_pine_door_cor.jpg",
+     "normal": "Casas/Texturas/rough_pine_door_normal.jpg",
+     "mask": "Casas/Texturas/rough_pine_door_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_vidro",
+     "cor": "Casas/Texturas/casa_vidro_cor.png",
+     "normal": "",
+     "mask": "Casas/Texturas/casa_vidro_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_janela_madeira",
+     "cor": "Casas/Texturas/wood_shutter_cor.jpg",
+     "normal": "Casas/Texturas/wood_shutter_normal.jpg",
+     "mask": "Casas/Texturas/wood_shutter_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "casa_zinco",
+     "cor": "Casas/Texturas/corrugated_iron_cor.jpg",
+     "normal": "Casas/Texturas/corrugated_iron_normal.jpg",
+     "mask": "Casas/Texturas/corrugated_iron_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Objetos/pier_madeira.fbx",
+   "categoria": "prop",
+   "medida": "largura",
+   "min": 13.51,
+   "max": 13.51,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "modular_wooden_pier_poles",
+     "cor": "Objetos/Texturas/modular_wooden_pier_poles_cor.jpg",
+     "normal": "Objetos/Texturas/modular_wooden_pier_poles_normal.jpg",
+     "mask": "Objetos/Texturas/modular_wooden_pier_poles_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "modular_wooden_pier_planks",
+     "cor": "Objetos/Texturas/modular_wooden_pier_planks_cor.jpg",
+     "normal": "Objetos/Texturas/modular_wooden_pier_planks_normal.jpg",
+     "mask": "Objetos/Texturas/modular_wooden_pier_planks_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "modular_wooden_pier_poles.001",
+     "cor": "Objetos/Texturas/modular_wooden_pier_poles_cor.jpg",
+     "normal": "Objetos/Texturas/modular_wooden_pier_poles_normal.jpg",
+     "mask": "Objetos/Texturas/modular_wooden_pier_poles_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Objetos/Barrel_01.fbx",
+   "categoria": "prop",
+   "medida": "altura",
+   "min": 0.85,
+   "max": 0.95,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "Barrel_01",
+     "cor": "Objetos/Texturas/Barrel_01_cor.jpg",
+     "normal": "Objetos/Texturas/Barrel_01_normal.jpg",
+     "mask": "Objetos/Texturas/Barrel_01_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Objetos/barrel_03.fbx",
+   "categoria": "prop",
+   "medida": "altura",
+   "min": 0.85,
+   "max": 0.95,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "barrel_03",
+     "cor": "Objetos/Texturas/barrel_03_cor.jpg",
+     "normal": "Objetos/Texturas/barrel_03_normal.jpg",
+     "mask": "Objetos/Texturas/barrel_03_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Objetos/stone_fire_pit.fbx",
+   "categoria": "prop",
+   "medida": "largura",
+   "min": 1.4,
+   "max": 1.6,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "stone_fire_pit",
+     "cor": "Objetos/Texturas/stone_fire_pit_cor.jpg",
+     "normal": "Objetos/Texturas/stone_fire_pit_normal.jpg",
+     "mask": "Objetos/Texturas/stone_fire_pit_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  },
+  {
+   "arquivo": "Objetos/wooden_crate_01.fbx",
+   "categoria": "prop",
+   "medida": "largura",
+   "min": 0.8,
+   "max": 0.9,
+   "colisor": "malha",
+   "materiais": [
+    {
+     "nome": "wooden_crate_01",
+     "cor": "Objetos/Texturas/wooden_crate_01_cor.jpg",
+     "normal": "Objetos/Texturas/wooden_crate_01_normal.jpg",
+     "mask": "Objetos/Texturas/wooden_crate_01_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ]
+  }
+ ],
+ "animais": [
+  {
+   "arquivo": "Animais/Jacare.fbx",
+   "papel": "jacare",
+   "comprimento": 3.2,
+   "inverter": false,
+   "materiais": [
+    {
+     "nome": "pele_jacare",
+     "cor": "Animais/Texturas/jacare_cor.png",
+     "normal": "Animais/Texturas/jacare_normal.png",
+     "mask": "Animais/Texturas/jacare_mask.png",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ],
+   "loops": [
+    "idle",
+    "walk",
+    "swim",
+    "dance"
+   ]
+  },
+  {
+   "arquivo": "Animais/Veado.fbx",
+   "papel": "presa",
+   "comprimento": 1.6,
+   "inverter": false,
+   "materiais": [
+    {
+     "nome": "body",
+     "cor": "Animais/Texturas/veado_corpo.png",
+     "normal": "",
+     "mask": "",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "head",
+     "cor": "Animais/Texturas/veado_cabeca.png",
+     "normal": "",
+     "mask": "",
+     "recorte": false,
+     "duasFaces": false
+    },
+    {
+     "nome": "Eye",
+     "cor": "",
+     "normal": "",
+     "mask": "",
+     "recorte": false,
+     "duasFaces": false
+    }
+   ],
+   "loops": [
+    "idle",
+    "run",
+    "eat"
+   ]
+  },
+  {
+   "arquivo": "Peixes/Lucio.fbx",
+   "papel": "peixe",
+   "comprimento": 1.1,
+   "inverter": false,
+   "materiais": [
+    {
+     "nome": "Esox-Shdr",
+     "cor": "Peixes/Texturas/lucio_cor.png",
+     "normal": "Peixes/Texturas/lucio_normal.png",
+     "mask": "Peixes/Texturas/lucio_mask.png",
+     "recorte": true,
+     "duasFaces": true
+    }
+   ],
+   "loops": [
+    "idle",
+    "walk",
+    "run"
+   ]
+  },
+  {
+   "arquivo": "Peixes/Rutilo.fbx",
+   "papel": "peixe",
+   "comprimento": 0.55,
+   "inverter": false,
+   "materiais": [
+    {
+     "nome": "Fish",
+     "cor": "Peixes/Texturas/rutilo_cor.png",
+     "normal": "",
+     "mask": "",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "Fish-PL",
+     "cor": "Peixes/Texturas/rutilo_cor.png",
+     "normal": "",
+     "mask": "",
+     "recorte": true,
+     "duasFaces": true
+    },
+    {
+     "nome": "Eyes.001",
+     "cor": "Peixes/Texturas/rutilo_cor.png",
+     "normal": "",
+     "mask": "",
+     "recorte": true,
+     "duasFaces": true
+    }
+   ],
+   "loops": [
+    "walk"
+   ]
+  }
+ ],
+ "terreno": [
+  {
+   "papel": "grama",
+   "nome": "leafy_grass",
+   "cor": "Terreno/leafy_grass_cor.jpg",
+   "normal": "Terreno/leafy_grass_normal.jpg",
+   "mask": "Terreno/leafy_grass_mask.png",
+   "tile": 5.0
+  },
+  {
+   "papel": "margem",
+   "nome": "brown_mud_leaves_01",
+   "cor": "Terreno/brown_mud_leaves_01_cor.jpg",
+   "normal": "Terreno/brown_mud_leaves_01_normal.jpg",
+   "mask": "Terreno/brown_mud_leaves_01_mask.png",
+   "tile": 4.0
+  },
+  {
+   "papel": "lama",
+   "nome": "mud_forest",
+   "cor": "Terreno/mud_forest_cor.jpg",
+   "normal": "Terreno/mud_forest_normal.jpg",
+   "mask": "Terreno/mud_forest_mask.png",
+   "tile": 4.0
+  },
+  {
+   "papel": "rocha",
+   "nome": "mossy_rock",
+   "cor": "Terreno/mossy_rock_cor.jpg",
+   "normal": "Terreno/mossy_rock_normal.jpg",
+   "mask": "Terreno/mossy_rock_mask.png",
+   "tile": 7.0
+  }
+ ],
+ "ceu": {
+  "arquivo": "Ceu/ceu_kloofendal_4k.hdr",
+  "solDir": [
+   0.5547,
+   0.7415,
+   -0.3775
+  ],
+  "neblina": [
+   0.69,
+   0.72,
+   0.8
+  ],
+  "exposicao": 1.0
+ }
+}
